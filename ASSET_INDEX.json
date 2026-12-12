@@ -1,0 +1,436 @@
+{
+  "package": "HK560_Animated_Skins",
+  "version": "1.0.1",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 118,
+      "sha256": "0f75e7c2193c0ebbcfc013a37bf22cb5ceb9dff3f71876c89a3a19c1e7d4f9bb"
+    },
+    {
+      "path": "icon.png",
+      "bytes": 124808,
+      "sha256": "7937714050b354f40468d9e2cd91fa65df11d266aef1f65e526fb3c9d965232a"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 375,
+      "sha256": "f05fa1eb903a5c7d5291feca109602169937a4f200a2a24542d6bc0a6bb21075"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod/materials/models/weapons_r2/alternator_smg/alternator.vmt",
+      "bytes": 688,
+      "sha256": "2b34aa91f96e57736bdc400c45d8d633a18434b4f4dc88882171f0a18b8f8260"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod/materials/models/weapons_r2/alternator_smg/alternator_skin.vtf",
+      "bytes": 2796424,
+      "sha256": "af985fce3866e09e1dff48ea03f00fc2b37121e039a76289e5ff5c864474211c"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod/materials/models/weapons_r2/alternator_smg/alternator_skin_animated.vtf",
+      "bytes": 671092048,
+      "sha256": "a4942bab1ebd7a820ba40c5d98c1a09f82fd67319d42c429487c427028a722d5"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod/materials/models/weapons_r2/alternator_smg/text2.vtf",
+      "bytes": 11144,
+      "sha256": "107063d35c71857522979615d3c0c1e49f53a97ab4ce0407ba602aff950a2cef"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod/models/weapons/alternator_smg/ptpov_alternator_smg.mdl",
+      "bytes": 2815731,
+      "sha256": "564960f84cb4dbdae9440282039c346ec7a6be7c8de6562b6df924cc1383e479"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod/models/weapons/alternator_smg/w_alternator_smg.mdl",
+      "bytes": 620454,
+      "sha256": "4f6c77a0bcbae50f6916b31034f29d03c02676f4caecadfb92e8ec30c1fca424"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod/models/weapons/alternator_smg/w_alternator_smg_stow.mdl",
+      "bytes": 421171,
+      "sha256": "191c83c917026fc7db051055c65ffa2e67e853433991f5a48ba5d07d1af4084e"
+    },
+    {
+      "path": "mods/HK560 animated Alternator/mod.json",
+      "bytes": 227,
+      "sha256": "a114333b5e48f3e4f8021127fdc18df74b5836b366c82a059136307e88846f52"
+    },
+    {
+      "path": "mods/HK560 animated car/mod.json",
+      "bytes": 220,
+      "sha256": "b0af1d44b33bd9a55efc6e7b20c9e310f1b66bc74c152ea190f8ebdb7ccac7ae"
+    },
+    {
+      "path": "mods/HK560 animated car/vpk/client_mp_common.bsp.pak000_000.vpk",
+      "bytes": 2520413459,
+      "sha256": "d00879277321cc5a8cea0f2a822f80324e613234a1c14039876a8e73be35a782"
+    },
+    {
+      "path": "mods/HK560 animated car/vpk/englishclient_mp_common.bsp.pak000_dir.vpk",
+      "bytes": 77798,
+      "sha256": "5607b9ed951e9648e66c69b8e07925a42e2aa280215cbc3dd545b85e206efcef"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod/materials/models/weapons_r2/charge_rifle/charge_rifl.vmt",
+      "bytes": 689,
+      "sha256": "725474f6cb4c8816b90b8bf450757a444848505e76a63545d34ea4d5f6e37a6a"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod/materials/models/weapons_r2/charge_rifle/charge_rifle_Base_v2.vtf",
+      "bytes": 167773168,
+      "sha256": "4b0e73d4dadade8a4f9eafb79f016c10b67e033a5e5f99d72cfffafde7b30445"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod/materials/models/weapons_r2/charge_rifle/charge_rifle_heat_col.vtf",
+      "bytes": 1048807,
+      "sha256": "3991be057e58c1e6f806fb62cb696cae9a8b3b1f206e89fa418e8dca5249961b"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod/materials/models/weapons_r2/charge_rifle/texture2_2.vtf",
+      "bytes": 11144,
+      "sha256": "107063d35c71857522979615d3c0c1e49f53a97ab4ce0407ba602aff950a2cef"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod/models/weapons/defender/ptpov_defender.mdl",
+      "bytes": 2201935,
+      "sha256": "62643f3996d8d07310eb53fddb07e20dfde494e9bc917b6f3cdf9dc77b6d5566"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod/models/weapons/defender/w_defender.mdl",
+      "bytes": 865579,
+      "sha256": "315c3c31b60317bc109c24b759a8ec606d0506109b72dae3e555b24c0d74813a"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod/models/weapons/defender/w_defender_stow.mdl",
+      "bytes": 779846,
+      "sha256": "93ea04a106da877540fee80f2190b708ac65f1c136795621576681df8757bad8"
+    },
+    {
+      "path": "mods/HK560 animated charge rifle/mod.json",
+      "bytes": 229,
+      "sha256": "3990f1a990c463f1881f3c749b6f87bacf76c362bc7a47b9b4dff5dd1783ded2"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/materials/models/weapons_r2/kraber_sr/ap_skin_animated.vtf",
+      "bytes": 550854760,
+      "sha256": "4893e0c8dd066f42998cadfe3d19615c3bc7ccb799325a8c683a2fa68c701df8"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/materials/models/weapons_r2/kraber_sr/caustic_water_01_alpha.vtf",
+      "bytes": 349784,
+      "sha256": "192d987d9ac2edb53aaee12b0d0034ac5f7dfdb09399052676e6559c6632994c"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/materials/models/weapons_r2/kraber_sr/krabe.vmt",
+      "bytes": 1389,
+      "sha256": "e30a81ac0814dd18a0ad051780262160cb756527fbfa37cb1256228148290e35"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/materials/models/weapons_r2/kraber_sr/kraber_col_neww.vtf",
+      "bytes": 2796424,
+      "sha256": "f2d4cee76ed1f58c28623fe3d7e04e6d95449b3b78629d9fc05c18e62b03c5b8"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/materials/models/weapons_r2/kraber_sr/kraber_col_nml.vtf",
+      "bytes": 2796424,
+      "sha256": "52555b18d6042ec4369287e298ce94ea99725c59d7324f133e73022163f08efb"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/materials/models/weapons_r2/kraber_sr/scroll_text2.vtf",
+      "bytes": 11144,
+      "sha256": "107063d35c71857522979615d3c0c1e49f53a97ab4ce0407ba602aff950a2cef"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/models/weapons/at_rifle/ptpov_at_rifle.mdl",
+      "bytes": 4768388,
+      "sha256": "dd141afd76445f49c935c00027e60796b3d2eef4393c4339ef24a9f8e5a5728d"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/models/weapons/at_rifle/w_at_rifle.mdl",
+      "bytes": 1249415,
+      "sha256": "00bfaa1033f521cd55c4bd7202792eaf5ae384f50e3c97f4dc6d34e622c56d73"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod/scripts/weapons/mp_weapon_sniper.txt",
+      "bytes": 19053,
+      "sha256": "3314d5d3191083b97d1b4e82482cf1f6f460df7587c8576afc14fe90102ecb23"
+    },
+    {
+      "path": "mods/HK560 animated kraber/mod.json",
+      "bytes": 223,
+      "sha256": "70c5c7de0ea9099fed96550ab9ab5e5c3edaa8fbacd5fec345954f6866bf4a32"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/201_Skadi_TCH_ByHK560.vtf",
+      "bytes": 671092048,
+      "sha256": "4dbb882ea18c68a525b2dd526183cbecdad3e27c2d0cb9de0c010528cba272bb"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/r101_col_neww.vtf",
+      "bytes": 5592640,
+      "sha256": "6ccdad6b5251b6274fbd6b22fa79c6413652a7248c6252de05a49f503c71952d"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/r101_col_neww_dark.vtf",
+      "bytes": 5592640,
+      "sha256": "feea8f03fa6eff5a36d97be8556e74b1c0b1315e4b50f4285204e38291967a13"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/r101_col_src.vtf",
+      "bytes": 2796424,
+      "sha256": "84491bb6abd258f03963f5d0a56faa8921a2f593ee63763a3332796bb6112387"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/r101_nml.vtf",
+      "bytes": 5592640,
+      "sha256": "16ad7ca5d5ea8fb62e569197bc4173da215adbee8fd14cc2fa31e636e45a415f"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/r101_sk.vmt",
+      "bytes": 705,
+      "sha256": "14317e327fcf0383f3968dcc9e80b7f2bf75d84597f2751abe5958efafaaa7a3"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/r101_text2.vtf",
+      "bytes": 11144,
+      "sha256": "107063d35c71857522979615d3c0c1e49f53a97ab4ce0407ba602aff950a2cef"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/materials/models/weapons/r101/r101_text3.vtf",
+      "bytes": 174984,
+      "sha256": "7284b3609e86dba245ecbbaa9225362b32dcece2410451b7e3407b3e9e1e0059"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/models/weapons/rspn101/ptpov_rspn101.mdl",
+      "bytes": 3618386,
+      "sha256": "12d0440dfc6bcf28ace3caa15de0311a9764aad6af21761e6ab8344b624cc884"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/models/weapons/rspn101/w_rspn101.mdl",
+      "bytes": 681202,
+      "sha256": "fb5181f4ec59b4d01b2f4e2b6127e83b1db933eb151829568c56d3ee792cfc14"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod/models/weapons/rspn101/w_rspn101_stow.mdl",
+      "bytes": 463340,
+      "sha256": "72333efd383647b420112a6f2f2c0310d13bc089d1293501c2c74cf89b6e3a22"
+    },
+    {
+      "path": "mods/HK560 animated R201/mod.json",
+      "bytes": 221,
+      "sha256": "a3555d7e4c5d5cc11b2edb5045c0d883c4ad9a64bb94c818e00baf3d2b90a1b7"
+    },
+    {
+      "path": "mods/HK560 animated volt/mod/materials/models/weapons/hemlok_smg/hemlock.vmt",
+      "bytes": 673,
+      "sha256": "9333a60165fed35837cb04952f7308ae0ac88383ca22d31b7d77a52beba94225"
+    },
+    {
+      "path": "mods/HK560 animated volt/mod/materials/models/weapons/hemlok_smg/hemlockskinanimt.vtf",
+      "bytes": 671092048,
+      "sha256": "1f3be76c264e5d67602ec08da98530fd482715b5234bb6528d905ccf6c70f59e"
+    },
+    {
+      "path": "mods/HK560 animated volt/mod/materials/models/weapons/hemlok_smg/hemlok_smg_skinnew1.vtf",
+      "bytes": 2796424,
+      "sha256": "1d83309e903badcaa64326c576f7ed604311877261d4dd5f212fce9452a53ce0"
+    },
+    {
+      "path": "mods/HK560 animated volt/mod/materials/models/weapons/hemlok_smg/scroll_text2.vtf",
+      "bytes": 11144,
+      "sha256": "107063d35c71857522979615d3c0c1e49f53a97ab4ce0407ba602aff950a2cef"
+    },
+    {
+      "path": "mods/HK560 animated volt/mod/models/weapons/hemlok_smg/ptpov_hemlok_smg.mdl",
+      "bytes": 2495271,
+      "sha256": "7815d1b9662f980ac74eb8299cb3c80ca420ddf15359bd9f1be132c74f944c66"
+    },
+    {
+      "path": "mods/HK560 animated volt/mod/models/weapons/hemlok_smg/w_hemlok_smg.mdl",
+      "bytes": 795703,
+      "sha256": "1481f1b61a0a6ddcc26749960417add7e5d0e8978a83f8da64f6aa4f39cae106"
+    },
+    {
+      "path": "mods/HK560 animated volt/mod.json",
+      "bytes": 221,
+      "sha256": "fedf864f0003cc0d530530091b238b73a4eccba03be479e20cf47d89f0862c74"
+    },
+    {
+      "path": "mods/HK560.Compatibility/keyvalues/scripts/weapons/mp_weapon_sniper.txt",
+      "bytes": 803,
+      "sha256": "012b3f2d3e1717d91d6119458a11fd082ee1458188f936fb813bbd8575a4e6bc"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/barrel_lights.vmt",
+      "bytes": 1024,
+      "sha256": "a46ec4aa97afd7020379bb2e38bbf4999ad76fac761365f8ce42ed14987f25b0"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/barrel_lights2.vmt",
+      "bytes": 1025,
+      "sha256": "328b9a3ad2247195e9ffeeac785ea38beafc5534ae1066b10809c0c391206a7e"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/barrel_lights3.vmt",
+      "bytes": 1196,
+      "sha256": "de7681d44c4b7579fe6ec4d61f24f91732c13978e5dc977fe232883192f36050"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/black.vtf",
+      "bytes": 11168,
+      "sha256": "7aa908d9f319131f283db948d2b25ac4d78a1287ba5b82addf1094be427a7a87"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/caustic_water_01.vtf",
+      "bytes": 1048807,
+      "sha256": "be4c7d49bbb639b140e2e5eeb17e246920374fa889e173f955a9ac5f2765812d"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/caustic_water_rot.vtf",
+      "bytes": 175000,
+      "sha256": "7b60d6cd96a015f187bdc48a2fa91a40e0921fce7273a57ae44c8e84717d15aa"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/custom_neon.vmt",
+      "bytes": 992,
+      "sha256": "19ec7b93c7887326e8d92d434569a23025d162d944bc657d39ff1d6df344d15c"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/gradient_flame.vtf",
+      "bytes": 22024,
+      "sha256": "a489898afa9a02faade49f7e77cebd4f92d6bba2cf60de5133c7c24ed84c9723"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/kraber_ammo.vmt",
+      "bytes": 766,
+      "sha256": "90a67d30dc5559552a4fb2a055d3859fcc8daed2edc2408e4cc436888a4a0bac"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/mode_full_col.vmt",
+      "bytes": 691,
+      "sha256": "63a4cefacfc3d755049ff11775533d27c66493933797f5c5ef8e644ad00f5560"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/primrose_ammo.vtf",
+      "bytes": 2796512,
+      "sha256": "b9d1ef82c4eef99966acb6da2f54d068b3c469c8fc884f8636e528155474f13b"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/at_rifle/white.vtf",
+      "bytes": 11168,
+      "sha256": "f5b6091f5e20025eb805305c4f3ff9b1b8fb3628e613148f1fa477418463dae7"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/attachments/nml.vtf",
+      "bytes": 175000,
+      "sha256": "22985cbae85c6b16c6063179f567bf2758fd1e947c17dd8169904ef4915a34de"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/attachments/opa.vtf",
+      "bytes": 349776,
+      "sha256": "63a90b49a6b6f8a09810e111276f43ca914ec3f39cbca9151cc7bfb9e5a0768b"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/attachments/opa_inv.vtf",
+      "bytes": 349776,
+      "sha256": "2899ba887865737259837b5029e656551d8fb9e4e65417ec35b28cfe2e9a7343"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/attachments/purple_space.vtf",
+      "bytes": 16777520,
+      "sha256": "2bd88bc5af9d6f2710f942f8b0c1134b3d816348e217fb12cc471e38e47d82af"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons/attachments/rifle_scope_lens_custom.vmt",
+      "bytes": 426,
+      "sha256": "26145af4ced70393d420c440175c4fad1ca834e5f2d18bb5f28372081caba498"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons_r2/attachments/hkwojak_square.vmt",
+      "bytes": 110,
+      "sha256": "78a9bf2a59e27490a8f3984f0f211582e60598dc37a8314bb8ec058057e6d1a4"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons_r2/attachments/scope_ads_custom01_crosshair.vmt",
+      "bytes": 112,
+      "sha256": "f0b5a2056f383d99cd0e6d47ad3bca1757b29219088ade665806770e11efe4ff"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons_r2/attachments/scope_ads_square_custom123.vmt",
+      "bytes": 110,
+      "sha256": "78a9bf2a59e27490a8f3984f0f211582e60598dc37a8314bb8ec058057e6d1a4"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons_r2/attachments/scope_cylinder_crosshair_wojak.vtf",
+      "bytes": 1398336,
+      "sha256": "f4322afcd00b3ac7bf85f4ac8d2b9cbfa92a992b6bdb00b8752400298128a5a8"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/materials/models/weapons_r2/attachments/scope_threat_crosshair_wojak.vtf",
+      "bytes": 1398336,
+      "sha256": "f4322afcd00b3ac7bf85f4ac8d2b9cbfa92a992b6bdb00b8752400298128a5a8"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/models/weapons/alternator_smg/ptpov_alternator_smg.mdl",
+      "bytes": 2957730,
+      "sha256": "9033aa1176ee3db168431e882ce4759510f174879eec802023ef5e7a3e24103a"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/models/weapons/at_rifle/anims_at_rifle.mdl",
+      "bytes": 4768388,
+      "sha256": "068a7aecbc2409dcfccb7e1fdb2900a2613a3330988cf3cc591ecb5705821ad6"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/models/weapons/at_rifle/ptpov_at_rifle.mdl",
+      "bytes": 4294773,
+      "sha256": "b17d52f23183cabb488db117704324cec0eff5b441f4e91fca17d0288cf83c3e"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/models/weapons/rspn101/ptpov_rspn101.mdl",
+      "bytes": 3618386,
+      "sha256": "12d0440dfc6bcf28ace3caa15de0311a9764aad6af21761e6ab8344b624cc884"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/models/weapons/rspn101/w_rspn101.mdl",
+      "bytes": 681202,
+      "sha256": "fb5181f4ec59b4d01b2f4e2b6127e83b1db933eb151829568c56d3ee792cfc14"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/models/weapons/rspn101/w_rspn101_stow.mdl",
+      "bytes": 463340,
+      "sha256": "72333efd383647b420112a6f2f2c0310d13bc089d1293501c2c74cf89b6e3a22"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/particles/primrose_vortex.pcf",
+      "bytes": 3935,
+      "sha256": "d072b0ef942f9087928e92c967da9e7fbc056775eed306ba15e1663d966a627a"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/particles/wpn_arc_cannon.pcf",
+      "bytes": 83586,
+      "sha256": "81d5ebcc8e3940206c9bb71b4c57fedd0db5e3cf106a3c597b3dc4bcdfe7d9ec"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/scripts/vscripts/s2_primrose.nut",
+      "bytes": 31336,
+      "sha256": "ab41a1ae8438b0f05f0d2278ff02b5fb59aeff27054d39b7efef65571de07979"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod/scripts/vscripts/s2_primrose_settings.nut",
+      "bytes": 3558,
+      "sha256": "beccdfc053ab7c0e8e4534c8f6b37027de55725607942b0c11599de840d3f180"
+    },
+    {
+      "path": "mods/HK560.Compatibility/mod.json",
+      "bytes": 5254,
+      "sha256": "5f14c847c072521928760575804e179869524c26b0c3351ecdd1ea280a6544b3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1951,
+      "sha256": "0efe45f72506b4264f6e120da0fb66dbc563cda4b8e720d9d9c25b523de9ba7c"
+    }
+  ]
+}

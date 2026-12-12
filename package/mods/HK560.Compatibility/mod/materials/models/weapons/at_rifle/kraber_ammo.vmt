@@ -1,0 +1,48 @@
+"Basic"
+{
+	"$basetexture"		"models\weapons\at_rifle\primrose_ammo"
+	"$frame"			"0"
+	"$color"			"[0.0 0.76 1.0]"
+	
+	"$customvarred" "0.0"
+	"$customvargreen" "0.0"
+	"$customvarblue" "0.0"
+	
+	"Proxies"
+	{
+		"ClipAmmo"
+		{
+			"resultVar" "$frame"
+		}
+		"ConVar"
+		{
+			convar			"s2_primrose_ammo_r"
+			resultVar		"$customvarred"
+		}
+		"ConVar"
+		{
+			convar			"s2_primrose_ammo_g"
+			resultVar		"$customvargreen"
+		}
+		"ConVar"
+		{
+			convar			"s2_primrose_ammo_b"
+			resultVar		"$customvarblue"
+		}
+		Equals
+		{
+			srcVar1			"$customvarred"
+			resultVar		"$color[0]"
+		}
+		Equals
+		{
+			srcVar1			"$customvargreen"
+			resultVar		"$color[1]"
+		}
+		Equals
+		{
+			srcVar1			"$customvarblue"
+			resultVar		"$color[2]"
+		}
+	}
+}

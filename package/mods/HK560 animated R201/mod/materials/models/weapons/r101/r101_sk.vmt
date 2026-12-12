@@ -1,0 +1,43 @@
+"UnlitTwoTexture"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\weapons\r101\201_Skadi_TCH_ByHK560"
+	"$texture2" "models\weapons\r101\r101_text2"
+	"$bumpmap" "models\weapons\r101\r101_nml"
+	
+	"$allowoverbright" "1"
+
+
+	//"$translucent" 1
+	//"$no_fullbright" 1
+	//"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1	
+
+	"$decal" "1"
+	"$model" 1
+	"$nocull" "1"
+	"$color" "[2.3 2.3 2.3]"
+	"Proxies"
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar $basetexture
+			animatedTextureFrameNumVar $frame
+			animatedTextureFrameRate 30
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" -.2
+			"texturescrollangle" 60
+		}
+
+	}
+
+
+	
+
+
+}

@@ -1,0 +1,10 @@
+{
+  "name": "HK560_Animated_Skins",
+  "version_number": "1.0.1",
+  "website_url": "https://github.com/GabanKillasta/HK560-Animated-Skins",
+  "description": "Six HK560 animated weapon skins with R201, Spinny Alternator, Primrose Kraber and scope compatibility fixes.",
+  "dependencies": [
+    "r2ion-Ion-1.31.900008",
+    "Gaban_killasta-Large_Profile_Config_Fix-1.0.0"
+  ]
+}

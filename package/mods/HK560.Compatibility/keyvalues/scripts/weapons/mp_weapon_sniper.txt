@@ -1,0 +1,24 @@
+WeaponData
+{
+	"printname"   									"`2Primrose Accelerator`0"
+	"shortprintname"								"`2Primrose Accelerator`0"
+	"description" 									"`2Utilizes an A6K-linked Singularity.`0"
+	"longdesc"										"`2Utilizes an A6K-linked Singularity.`0\nOne more day with a best friend."
+	"OnWeaponPrimaryAttack"							"OnWeaponPrimaryAttack_weapon_primrose"
+	"OnProjectileCollision"							"OnProjectileCollision_weapon_primrose"
+	"OnWeaponReload"								"OnWeaponReload_weapon_primrose"
+	"fire_sound_2_player_1p"						""
+	"fx_muzzle_flash_view"							""
+	"ui1_enable"		"1"
+	UiData1
+	{
+		"ui"									"ui/r101_ammo_counter"
+		"mesh"							"models/weapons/attachments/kraber_rui_lower"
+		Args
+		{
+			vis						player_zoomfrac
+			ammo						weapon_ammo
+			clipSize					weapon_clipSize
+		}
+	}
+}

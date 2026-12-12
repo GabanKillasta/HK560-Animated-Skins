@@ -1,0 +1,43 @@
+"UnlitTwoTexture"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\weapons_r2\alternator_smg\alternator_skin_animated"
+	
+	"$texture2" "models\weapons_r2\alternator_smg\text2"
+	
+	"$allowoverbright" "1"
+
+
+	//"$translucent" 1
+	//"$no_fullbright" 1
+	//"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1	
+
+	"$decal" "1"
+	"$model" 1
+	"$nocull" "1"
+	"$color" "[2.6 2.6 2.6]"
+	"Proxies"
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar $basetexture
+			animatedTextureFrameNumVar $frame
+			animatedTextureFrameRate 30
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" -.2
+			"texturescrollangle" 60
+		}
+
+	}
+
+
+	
+
+
+}
