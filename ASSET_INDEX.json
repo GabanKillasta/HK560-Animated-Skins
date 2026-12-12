@@ -1,11 +1,16 @@
 {
   "package": "HK560_Animated_Skins",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 127,
-      "sha256": "8f68d14bf65d04c2ad54d7873c6b8b3e3878978bff186fd5fe69a909cc8ea739"
+      "bytes": 265,
+      "sha256": "94b5578d3b142c386b838e87d167850402aa8fe8444da80504147482d0412f90"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2891,
+      "sha256": "0e652d9a6abc95f738b7edd7e7ddf6a4e6a469479a1814636763c5e0abb2aa1d"
     },
     {
       "path": "icon.png",
@@ -13,9 +18,19 @@
       "sha256": "0d8c1c83fa51025f7eab85e61dea833489253986e40b630f00b5a883be1f756d"
     },
     {
+      "path": "licenses/ProfileConfigFix-MinHook.txt",
+      "bytes": 4446,
+      "sha256": "4f21f857550d7be854da6ea5f2da4e6775ca4e3fbb535e4f3d961c47d0bf3335"
+    },
+    {
       "path": "manifest.json",
-      "bytes": 316,
-      "sha256": "c8ff04adb8573a7b84f390e10a57cfec5915b1b572d07ecfc4e47103acc9b22a"
+      "bytes": 307,
+      "sha256": "c478600d8e1964a97a5a38deecb63849a322439db0518527c5174e2e9030538c"
+    },
+    {
+      "path": "mods/HK560.Alternator/mod.json",
+      "bytes": 176,
+      "sha256": "b8db2dd702a6ad3441865b24d16f626e1e9eff1a5d8d8716be5fc23d9469de99"
     },
     {
       "path": "mods/HK560.Alternator/mod/materials/models/weapons_r2/alternator_smg/alternator.vmt",
@@ -53,9 +68,9 @@
       "sha256": "191c83c917026fc7db051055c65ffa2e67e853433991f5a48ba5d07d1af4084e"
     },
     {
-      "path": "mods/HK560.Alternator/mod.json",
-      "bytes": 176,
-      "sha256": "b8db2dd702a6ad3441865b24d16f626e1e9eff1a5d8d8716be5fc23d9469de99"
+      "path": "mods/HK560.CAR/mod.json",
+      "bytes": 162,
+      "sha256": "d137f859fb51b48b23596818a82a54771874411c78cf2d5ed352ccbdf9eb9b7a"
     },
     {
       "path": "mods/HK560.CAR/mod/materials/models/weapons/attachments/car/ac.vmt",
@@ -123,9 +138,9 @@
       "sha256": "b2a10c656a5793e88419c841e335ea44b3bfa14f97db77266e4b75c89ff0db16"
     },
     {
-      "path": "mods/HK560.CAR/mod.json",
-      "bytes": 162,
-      "sha256": "d137f859fb51b48b23596818a82a54771874411c78cf2d5ed352ccbdf9eb9b7a"
+      "path": "mods/HK560.ChargeRifle/mod.json",
+      "bytes": 180,
+      "sha256": "cfac8d7a2750433c1976c4ad5b1f1191142f036910b1c7bd5d3df719dce62308"
     },
     {
       "path": "mods/HK560.ChargeRifle/mod/materials/models/weapons_r2/charge_rifle/charge_rifl.vmt",
@@ -163,9 +178,9 @@
       "sha256": "93ea04a106da877540fee80f2190b708ac65f1c136795621576681df8757bad8"
     },
     {
-      "path": "mods/HK560.ChargeRifle/mod.json",
-      "bytes": 180,
-      "sha256": "cfac8d7a2750433c1976c4ad5b1f1191142f036910b1c7bd5d3df719dce62308"
+      "path": "mods/HK560.Kraber/mod.json",
+      "bytes": 168,
+      "sha256": "1ace06e153ad7ece50977469fd231a58cac587eafabd276004856eb23051d210"
     },
     {
       "path": "mods/HK560.Kraber/mod/materials/models/weapons_r2/kraber_sr/ap_skin_animated.vtf",
@@ -213,9 +228,9 @@
       "sha256": "3314d5d3191083b97d1b4e82482cf1f6f460df7587c8576afc14fe90102ecb23"
     },
     {
-      "path": "mods/HK560.Kraber/mod.json",
-      "bytes": 168,
-      "sha256": "1ace06e153ad7ece50977469fd231a58cac587eafabd276004856eb23051d210"
+      "path": "mods/HK560.R201/mod.json",
+      "bytes": 166,
+      "sha256": "39cc775a2b730792da67c671c464d0491d768428ef2d42045ea7a135712e702c"
     },
     {
       "path": "mods/HK560.R201/mod/materials/models/weapons/r101/201_Skadi_TCH_ByHK560.vtf",
@@ -273,9 +288,9 @@
       "sha256": "72333efd383647b420112a6f2f2c0310d13bc089d1293501c2c74cf89b6e3a22"
     },
     {
-      "path": "mods/HK560.R201/mod.json",
-      "bytes": 166,
-      "sha256": "39cc775a2b730792da67c671c464d0491d768428ef2d42045ea7a135712e702c"
+      "path": "mods/HK560.Volt/mod.json",
+      "bytes": 164,
+      "sha256": "c1cd5290344ac6e61e7fbca1cd94ba9441b4e56591d6671b236ff15a3a480c15"
     },
     {
       "path": "mods/HK560.Volt/mod/materials/models/weapons/hemlok_smg/hemlock.vmt",
@@ -308,14 +323,14 @@
       "sha256": "1481f1b61a0a6ddcc26749960417add7e5d0e8978a83f8da64f6aa4f39cae106"
     },
     {
-      "path": "mods/HK560.Volt/mod.json",
-      "bytes": 164,
-      "sha256": "c1cd5290344ac6e61e7fbca1cd94ba9441b4e56591d6671b236ff15a3a480c15"
+      "path": "plugins/ProfileConfigFix.dll",
+      "bytes": 183296,
+      "sha256": "abbb96e9bd65481443e67b7f50586843bac83b77f61ecffb648af09a286664de"
     },
     {
-      "path": "README.md",
-      "bytes": 1813,
-      "sha256": "8ca0f73b6ab5e3aee46352a540fd9e67a06713cc37e4d7d18653395a76149066"
+      "path": "sources/PROFILE-CONFIG-FIX.md",
+      "bytes": 1106,
+      "sha256": "361dc6a1d069328898413c64e2b490db279ced8b4ff91b70b3d91e2bb0118527"
     }
   ]
 }
