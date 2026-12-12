@@ -31,3 +31,7 @@ Built for Titanfall 2 / Ion. The tested client elsewhere in this set is [Ion 1.3
 ## Repository downloads
 
 Text manifests and materials are in `package/`. Complete original model/texture assets are attached to the release, with checksums in `ASSET_INDEX.json`.
+
+The full normal-pack ZIP is 2,899,907,599 bytes. GitHub's release-asset limit requires two download parts. Download both parts plus `HK560-DOWNLOADS.json` and `Join-HK560-Zip.ps1` from release 1.1.0 into one directory, then run the join script. It reconstructs and verifies the complete ZIP with SHA-256 `a7b2c5ba04d53c98716817dd60710895151f6b2937a5cd3b082ef30fc56cc8ed`.
+
+The desktop delivery already contains the complete single ZIP and does not need joining. The two GitHub parts are not independently installable mods.
