@@ -1,1 +1,1 @@
-Third-party code/artwork retain their original ownership. See the package README, licenses and sources.
+Original skins and weapon assets: HK560. Prior stock-skin model fixes are retained. This normal pack includes no Primrose, Spinny or Wojak code/assets.

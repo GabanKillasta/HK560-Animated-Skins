@@ -1,22 +1,29 @@
-# HK560 Animated Skins — compatibility pack
+# Animated Weapon Skins
 
-Six animated HK560 weapon skins: R-201, Alternator, Kraber, CAR, Charge Rifle and Volt. Includes the R201 default-skin correction, Spinny Alternator animations, Primrose Kraber effects and the supplied scope compatibility assets.
+Original weapon skins by **HK560**.
 
-Built and checked with **Ion 1.31.15 Patch 1**. The Thunderstore Ion dependency is an older packaged build; install the tested [Ion GitHub release](https://github.com/r2ion/Ion/releases/tag/v1.31.15_1) if needed.
+This package contains six independently toggleable mods: Alternator, CAR, Charge Rifle, Kraber, R-201, and Volt. All models, materials, and textures are loose files; there are no VPKs. Previous skin fixes are retained.
 
-Install through a mod manager. For manual installation, extract this ZIP into its own folder under `Titanfall2/R2Northstar/packages/`, then fully restart Ion. Do not use live mod reloads for these native packages.
+## Install
 
-## Installation and compatibility
+1. Close the game.
+2. Remove the previous `HK560.AnimatedSkins` package folder completely. Do not merge over the old version: its combined mod would remain active.
+3. Move this `HK560.AnimatedSkins` folder into `Titanfall2/R2Northstar/packages`.
+4. Move any earlier individual HK skin/fix mods out of active mods/packages folders.
+5. Enable or disable the six `HK560 - ... Animated Skin` mods individually in the mod menu, then restart the game.
 
-Remove older HK560 skin/compatibility folders and separate Spinny, Primrose, Wojak and HK560.SkinFix replacements before installing this complete pack. Keep the bundled `mods/` tree intact. The six weapon skins and compatibility layer are separate internal modules. The download is large because it includes the original animated texture frames and CAR VPK; they have not been downsampled or stripped.
+Only the six HK skins are included. Primrose, Wojak, and Spinny Alternator are not included.
 
-## Changes
+## Scope coverage
 
-Nine runtime colour outputs no longer bloat the player profile; identical writes are skipped. Idle polling is reduced, invalid timing inputs use fallbacks, viewmodel/victim checks were added, beam effects are cleaned up, and kill-reactive colours receive kill timestamps.
+The supplied CAR assets contain four custom sight materials and textures. The other supplied skins do not include corresponding custom sight materials. This package preserves the supplied scope coverage; it does not invent replacement scope textures.
 
-These compatibility changes still need broader live weapon/effect testing. A local match test was blocked by an unrelated Animated Clan Tag server-script error.
+## Credits and verification
 
-## Credits
+Original skins and weapon assets: HK560. Cover illustration uses the supplied in-game screenshots as references.
 
-Original animated skins and artwork: **HK560**. Included integrations retain their original Spinny Alternator, S2.Primrose and Wojak attribution. Packaging and compatibility fixes: GabanKillasta. No ownership of third-party artwork is claimed.
-This project is AI-assisted. Third-party artwork and code retain their original ownership and notices.
+Asset checksums and archive integrity verified. In-game testing is still required.
+
+## Client and package
+
+Built for Titanfall 2 / Ion. The tested client elsewhere in this set is [Ion 1.31.15 Patch 1](https://github.com/r2ion/Ion/releases/tag/v1.31.15_1); the Thunderstore Ion dependency may install an older packaged build. This is the **normal HK pack**, not the custom Primrose Kraber combination. It contains six HK modules and no compatibility/effect layer. Existing stock-skin model fixes are retained. Packaging is AI-assisted.

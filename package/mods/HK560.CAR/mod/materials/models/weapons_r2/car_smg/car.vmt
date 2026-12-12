@@ -1,0 +1,44 @@
+//This is an animated skin for Titanfall2 CAR weapon made by HK560(https://space.bilibili.com/7342356).
+//Edit at your own risk.
+"basic"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\weapons_r2\car_smg\animatedSk1"
+	//"$texture2" "models\weapons_r2\car_smg\text4"
+	
+	"$allowoverbright" "1"
+
+
+	//"$translucent" 1
+	//"$no_fullbright" 1
+	//"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1	
+
+	"$decal" "1"
+	"$model" 1
+	"$nocull" "1"
+
+	"Proxies"
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar $basetexture
+			animatedTextureFrameNumVar $frame
+			animatedTextureFrameRate 30
+		}
+		//"TextureScroll"
+		//{
+			//"texturescrollvar" "$texture2transform"
+			//"texturescrollrate" -.2
+			//"texturescrollangle" 60
+		//}
+
+	}
+
+
+	
+
+
+}
