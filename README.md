@@ -24,3 +24,9 @@ This project is AI-assisted. Third-party artwork and code retain their original 
 ## Repository and downloads
 
 Text scripts and metadata are in `package/`. Complete install/upload ZIPs are attached to this repository's GitHub releases, including binary textures/models that are too large for ordinary Git commits. `ASSET_INDEX.json` records every payload file and SHA-256. Do not install the source tree as a complete mod without the matching release assets.
+
+## Large GitHub download
+
+The complete Thunderstore ZIP is 3,018,347,628 bytes, exceeding GitHub's 2 GiB per-asset limit. The release therefore attaches two binary ZIP parts, `HK560-DOWNLOADS.json` and `Join-HK560-Zip.ps1`. Download all four files into one directory, then run the join script to reconstruct and verify `Gaban_killasta-HK560_Animated_Skins-1.0.1.zip`.
+
+The two parts are byte segments of one ZIP, not separate installable mods. The reconstructed ZIP has SHA-256 `000ef0f6658144d5f757e045cd8ba115b8c41ee4c3642b967955011fc22df10b` and can be uploaded to Thunderstore unchanged. The desktop delivery already contains this single complete ZIP; it does not need joining.
